@@ -1,0 +1,44 @@
+So, I wanted an animated set of stairs. I have seen a few videos on Youtube, where people have either had a strip of white LEDs mounted under the stairs, or LEDs lighting the step of the stairs from left and right.
+I wanted to have the full monty:
+- using NeoPixels, as you can control the colour and brightness of each individual LED
+- using RGB**W** type, as the W in there makes it making nicer (more natural) light
+- base it on the ESP8266, I did not really have any experience with, but I have been told it is awesome
+- have it automatic (IR sensor triggered), that is obvious
+- have a separate button or Alexa connected, so that I can show off
+
+My stairs go from ground floor to first floor (I have more, but I wanted to do it on those two flights only). Each flight of stairs has 8 steps - a total of 16 steps. They are about 1m wide.
+
+# Choosing the right NeoPixel Types
+There are quite a few NeoPixel types around. Most common are the WS2812. There are also a type called SK6812, which are fully compatible. Apparently, they have less voltage drop (compared to WS2812) and are more robust - but do not quote me on that, I did not do proper research on those facts.
+So, I went for those SK6812 ones and they worked fine for me in the end. They come in three styles:
+- IP30: the "blank" ones, they have no coating, not water proof or even resistant, good for indoor
+- IP65: they are sort of silicon coated and have self adhesive tape at the back, water resistant
+- IP67: they come in a silicon tube, good for outdoors I guess
+
+As I need to wipe my stairs every now and then, I decided for the IP65 ones. In hindsight, I could have gone for the IP30 ones, as I decided to use aluminium profiles, to have it look nice, clean and professional.
+ So I ordered 20 corner profiles, which I can mount with clips under my stairs in a 90 degree angle corner.
+For those, I paid about 80€ - but they are totally worth it!
+
+For the LEDs in RGBWW and IP65, the costs are about:
+30 LEDs/m -> 22€ / 5m
+60 LEDs/m -> 28€ / 5m
+144 LEDs/m -> 18€ / 1m
+The other factor you have to take into account is current. The more LEDs/m the more current, which amounts to about:
+30 LEDs/m -> 1.8A/m
+60 LEDs/m -> 3.6A/m
+144 LEDs/m -> 8.6A/m
+With 18 steps à 1m, this amounts overall to:
+30 LEDs/m -> 1.8A/m -> 28.8A
+60 LEDs/m -> 3.6A/m -> 57.6A
+144 LEDs/m -> 8.6A/m -> 138.24A
+All at full brightness of course. Now, the last one is out of the question, I am not having a cable running 138Amps in my house, now way! The 57Amps, could possible be fine. But in the end I decided per gut feeling for the 28.8Amps, i.e. the 30 LEDs/m type of stripes; the current consumption was the deciding factor for me.
+
+BTW: I ordered all of this from China.
+
+As power cables, I used 2.5mm^2 (proper) copper wires, which I did not order from China, but from Germany. I wanted to make sure, I am getting good material. 2.5mm^2 can carry about 32Amps (per German standards), so I have small, but some safety. As they are not lit for very long times, this should be plenty.
+
+
+
+
+
+
