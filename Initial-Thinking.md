@@ -1,3 +1,4 @@
+# General Thoughts
 So, I wanted an animated set of stairs. I have seen a few videos on Youtube, where people have either had a strip of white LEDs mounted under the stairs, or LEDs lighting the step of the stairs from left and right.
 I wanted to have the full monty:
 - using NeoPixels, as you can control the colour and brightness of each individual LED
@@ -8,7 +9,7 @@ I wanted to have the full monty:
 
 My stairs go from ground floor to first floor (I have more, but I wanted to do it on those two flights only). Each flight of stairs has 8 steps - a total of 16 steps. They are about 1m wide.
 
-# Choosing the right NeoPixel Types
+## Choosing the right NeoPixel Types
 There are quite a few NeoPixel types around. Most common are the WS2812. There are also a type called SK6812, which are fully compatible. Apparently, they have less voltage drop (compared to WS2812) and are more robust - but do not quote me on that, I did not do proper research on those facts.
 So, I went for those SK6812 ones and they worked fine for me in the end. They come in three styles:
 - IP30: the "blank" ones, they have no coating, not water proof or even resistant, good for indoor
@@ -19,11 +20,11 @@ As I need to wipe my stairs every now and then, I decided for the IP65 ones. In 
  So I ordered 20 corner profiles, which I can mount with clips under my stairs in a 90 degree angle corner.
 For those, I paid about 80€ - but they are totally worth it!
 
-For the LEDs in RGBWW and IP65, the costs are about:
-30 LEDs/m -> 22€ / 5m
-60 LEDs/m -> 28€ / 5m
-144 LEDs/m -> 18€ / 1m
-The other factor you have to take into account is current. The more LEDs/m the more current, which amounts to about:
+For the LEDs in RGBWW and IP65. What I paid back then is there, in brackets are the costs as of writing this wiki (March 2018):
+30 LEDs/m -> 37€ (22€) / 5m
+60 LEDs/m -> 50€ (28€) / 5m
+144 LEDs/m -> 28€ (18€) / 1m
+The other factor you have to take into account is current. The more LEDs/m the more current, the calculations for the LEDs in question are:
 30 LEDs/m -> 1.8A/m
 60 LEDs/m -> 3.6A/m
 144 LEDs/m -> 8.6A/m
@@ -35,7 +36,16 @@ All at full brightness of course. Now, the last one is out of the question, I am
 
 BTW: I ordered all of this from China.
 
+## Cabling
 As power cables, I used 2.5mm^2 (proper) copper wires, which I did not order from China, but from Germany. I wanted to make sure, I am getting good material. 2.5mm^2 can carry about 32Amps (per German standards), so I have small, but some safety. As they are not lit for very long times, this should be plenty.
+
+## Power Supplies
+Power supplies is the next thing: I have a standard one from eBay, which supplies about 30Amps. Close, but it works and does not really get even warm.
+
+## MicroProcessor
+For me the choice was clear, it is going to be an ESP8266. I only played around with it for a few hours, when I started this project, but it seemed to be able to do the job.
+
+
 
 
 
