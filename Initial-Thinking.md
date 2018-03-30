@@ -14,25 +14,38 @@ There are quite a few NeoPixel types around. Most common are the WS2812. There a
 So, I went for those SK6812 ones and they worked fine for me in the end. They come in three styles:
 - IP30: the "blank" ones, they have no coating, not water proof or even resistant, good for indoor
 - IP65: they are sort of silicon coated and have self adhesive tape at the back, water resistant
+
+<a href="url"><img src="https://github.com/ThomasStolt/Stair-Light-Project/blob/master/images/IMG_1907.jpg" align="right" height="200"></a>
+
+<a href="url"><img src="https://github.com/ThomasStolt/Stair-Light-Project/blob/master/images/IMG_1909.jpg" align="right" height="200"></a>
+
 - IP67: they come in a silicon tube, good for outdoors I guess
 
-As I need to wipe my stairs every now and then, I decided for the IP65 ones. In hindsight, I could have gone for the IP30 ones, as I decided to use aluminium profiles, to have it look nice, clean and professional.
- So I ordered 20 corner profiles, which I can mount with clips under my stairs in a 90 degree angle corner.
-For those, I paid about 80€ - but they are totally worth it!
+<a href="url"><img src="https://github.com/ThomasStolt/Stair-Light-Project/blob/master/images/IMG_1908.jpg" align="right" height="200"></a>
 
-For the LEDs in RGBWW and IP65. What I paid back then is there, in brackets are the costs as of writing this wiki (March 2018):
-30 LEDs/m -> 37€ (22€) / 5m
-60 LEDs/m -> 50€ (28€) / 5m
-144 LEDs/m -> 28€ (18€) / 1m
-The other factor you have to take into account is current. The more LEDs/m the more current, the calculations for the LEDs in question are:
-30 LEDs/m -> 1.8A/m
-60 LEDs/m -> 3.6A/m
-144 LEDs/m -> 8.6A/m
+<a href="url"><img src="https://github.com/ThomasStolt/Stair-Light-Project/blob/master/images/IMG_1906.jpg" align="right" height="200"></a>
+As I need to wipe my stairs every now and then, I decided for the IP65 ones. In hindsight, I could have gone for the IP30 ones, as I decided to use aluminium profiles, to have it look nice, clean and professional.
+ So I ordered 20 corner profiles, each 1m length, which I can mount with clips under my stairs in a 90 degree angle corner.
+For those, I paid about 80€ - but they are totally worth it! They come with a very nice, milky cover, with end caps (one with, one without holes for cabling) and small metal clips to mount them.
+
+I wanted to use LEDs in RGBWW (Red - Green - Blue - Warm White) and IP65. What I paid back then is the list below, in brackets are the costs as of writing this wiki (March 2018):
+- 30 LEDs/m -> 37€ (22€) / 5m
+- 60 LEDs/m -> 50€ (28€) / 5m
+- 144 LEDs/m -> 28€ (18€) / 1m
+
+The other important factor you have to take into account is current. The more LEDs/m the more current, the calculations for the LEDs in question are:
+
+- 30 LEDs/m -> 1.8A/m
+- 60 LEDs/m -> 3.6A/m
+- 144 LEDs/m -> 8.6A/m
+
 With 18 steps à 1m, this amounts overall to:
-30 LEDs/m -> 1.8A/m -> 28.8A
-60 LEDs/m -> 3.6A/m -> 57.6A
-144 LEDs/m -> 8.6A/m -> 138.24A
-All at full brightness of course. Now, the last one is out of the question, I am not having a cable running 138Amps in my house, now way! The 57Amps, could possible be fine. But in the end I decided per gut feeling for the 28.8Amps, i.e. the 30 LEDs/m type of stripes; the current consumption was the deciding factor for me.
+
+- 30 LEDs/m -> 1.8A/m -> 28.8A
+- 60 LEDs/m -> 3.6A/m -> 57.6A
+- 144 LEDs/m -> 8.6A/m -> 138.24A
+
+All at full brightness of course. Now, the last one is out of the question, I am not having a cable running 138Amps in my house, now way! The 57Amps, could possible be fine. But in the end I decided per gut feeling for the 28.8Amps, i.e. the 30 LEDs/m type of stripes. One: it was cheaper, two: it was likely be bright enough and three: the current consumption, which was the deciding factor for me.
 
 BTW: I ordered all of this from China.
 
