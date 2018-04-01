@@ -14,13 +14,13 @@ There are quite a few NeoPixel types around. Most common are the WS2812. There a
 So, I went for those SK6812 ones and they worked fine for me in the end. They come in three styles:
 - IP30: the "blank" ones, they have no coating, are not water proof or even resistant, but good for indoor (not pictured here)
 
-- IP65: they are sort of silicon coated and have self adhesive tape at the back, water resistant
+- IP65: they have a kind of "silicon hat" to protect them from humidity. I have seen people arguing that that will hinder heat dissipation, event if that were true, for this project, they are not on that long a time and rarely at full brightness. They self adhesive tape at the back.
 
 <a href="url"><img src="https://github.com/ThomasStolt/Stair-Light-Project/blob/master/images/IMG_1907.jpg" align="right" height="200"></a>
 
 <a href="url"><img src="https://github.com/ThomasStolt/Stair-Light-Project/blob/master/images/IMG_1909.jpg" align="right" height="200"></a>
 
-- IP67: they come in a silicon tube, good for outdoors I guess
+- IP67: they come in a silicon tube, good for outdoors I guess. You can get them in a maximum length of 1m and even then, they have soldered together in about the middle of the strip. I guess, they just don't make them that long. They don't have a self adhesive tape at the back, so you might need to buy your own, if you want to stick them somewhere.
 
 <a href="url"><img src="https://github.com/ThomasStolt/Stair-Light-Project/blob/master/images/IMG_1908.jpg" align="right" height="200"></a>
 
