@@ -71,8 +71,12 @@ All at full brightness of course. Now, the last one is out of the question, I am
 
 BTW: I ordered all of this from China.
 
-## Cabling
-As power cables, I used 2.5mm^2 (proper) copper wires, which I did not order from China, but from Germany. I wanted to make sure, I am getting good material. 2.5mm^2 can carry about 32Amps (per German standards), so I have small, but some safety. As they are not lit for very long times, this should be plenty.
+## Cabling to the Steps
+For the main (5V) power cables, I used 2.5mm^2 (proper) copper wires, which I did not order from China, but from Germany. I wanted to make sure, I am getting good material. 2.5mm^2 can carry about 32Amps (per German norms), so I have small, but some safety. As they are not lit for very long times and rarely at full brightness, this should be plenty. They run like a "bus" along the sides of the stairs. At every step I removed the isolation at about 5mm and soldered wires (0.2^2mm) to them, carefully restoring the isolation with electricians tape. They then end in a Dean plug.
+For the signal in and out I used 0.14^2mm wires, which end at every step in a JST plug.
+I then manufactured the light bars from the profiles, with corresponding plugs and I can now easily replace them, should they break.
+I was a bit concerned, as my landing (between the two flights of stairs) requires about 3.5meters of cabling from the last LED of the first flight to the first LED of the second flight of stairs. But I am experiencing absolutely no issues whatsoever.
+
 
 ## Power Supplies
 Power supplies is the next thing: I have a standard one from eBay, which supplies about 30Amps. Close, but it works and does not really get even warm.
