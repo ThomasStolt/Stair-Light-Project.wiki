@@ -42,7 +42,7 @@ As I need to wipe my stairs every now and then, I decided for the IP65 ones. In 
 For those, I paid about 80€ - but they are totally worth it! They come with a very nice, milky cover, with end caps (one with, one without holes for cabling) and small metal clips to mount them.
 
 <table class="image">
-<caption align="bottom">SK6812, 144 LEDs / m, IP67</caption>
+<caption align="bottom">Aluminium corner profiles for LED stripes</caption>
 <tr>
 <td>
 <a href="url"><img src="https://github.com/ThomasStolt/Stair-Light-Project/blob/master/images/IMG_1906.jpg" align="right" height="200"></a>
