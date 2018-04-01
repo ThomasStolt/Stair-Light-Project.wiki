@@ -41,7 +41,14 @@ As I need to wipe my stairs every now and then, I decided for the IP65 ones. In 
  So I ordered 20 corner profiles, each 1m length, which I can mount with clips under my stairs in a 90 degree angle corner.
 For those, I paid about 80€ - but they are totally worth it! They come with a very nice, milky cover, with end caps (one with, one without holes for cabling) and small metal clips to mount them.
 
+<table class="image">
+<caption align="bottom">SK6812, 144 LEDs / m, IP67</caption>
+<tr>
+<td>
 <a href="url"><img src="https://github.com/ThomasStolt/Stair-Light-Project/blob/master/images/IMG_1906.jpg" align="right" height="200"></a>
+</td>
+</tr>
+</table>
 
 I wanted to use LEDs in RGBWW (Red - Green - Blue - Warm White) and IP65. What I paid back then is the list below, in brackets are the costs as of writing this wiki (March 2018):
 - 30 LEDs/m -> 37€ (22€) / 5m
