@@ -24,11 +24,6 @@ So, I went for those SK6812 ones and they worked fine for me in the end. They co
 <img src="https://github.com/ThomasStolt/Stair-Light-Project/blob/master/images/IMG_1909.jpg" height="200"/>
 </td>
 </tr>
-<tr>
-<td>
-<img src="https://github.com/ThomasStolt/Stair-Light-Project/blob/master/images/IMG_1909.jpg" height="200"/>
-</td>
-</tr>
 </table>
 
 <a href="url"><img src="https://github.com/ThomasStolt/Stair-Light-Project/blob/master/images/IMG_1909.jpg" align="right" height="200"></a>
