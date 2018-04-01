@@ -26,11 +26,16 @@ So, I went for those SK6812 ones and they worked fine for me in the end. They co
 </tr>
 </table>
 
-<a href="url"><img src="https://github.com/ThomasStolt/Stair-Light-Project/blob/master/images/IMG_1909.jpg" align="right" height="200"></a>
-
 - IP67: they come in a silicon tube, good for outdoors I guess. You can get them in a maximum length of 1m and even then, they have soldered together in about the middle of the strip. I guess, they just don't make them that long. They don't have a self adhesive tape at the back, so you might need to buy your own, if you want to stick them somewhere.
 
-<a href="url"><img src="https://github.com/ThomasStolt/Stair-Light-Project/blob/master/images/IMG_1908.jpg" align="right" height="200"></a>
+<table class="image">
+<caption align="bottom">SK6812, 144 LEDs / m, IP67</caption>
+<tr>
+<td>
+<img src="https://github.com/ThomasStolt/Stair-Light-Project/blob/master/images/IMG_1908.jpg" height="200"/>
+</td>
+</tr>
+</table>
 
 As I need to wipe my stairs every now and then, I decided for the IP65 ones. In hindsight, I could have gone for the IP30 ones, as I decided to use aluminium profiles, to have it look nice, clean and professional.
  So I ordered 20 corner profiles, each 1m length, which I can mount with clips under my stairs in a 90 degree angle corner.
