@@ -22,6 +22,8 @@ So, I went for those SK6812 ones and they worked fine for me in the end. They co
 <td>
 <img src="https://github.com/ThomasStolt/Stair-Light-Project/blob/master/images/IMG_1907.jpg"/>
 </td>
+</tr>
+<tr>
 <td>
 <img src="https://github.com/ThomasStolt/Stair-Light-Project/blob/master/images/IMG_1909.jpg" height="200"/>
 </td>
