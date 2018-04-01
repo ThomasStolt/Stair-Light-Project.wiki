@@ -12,7 +12,7 @@ My stairs go from ground floor to first floor (I have more, but I wanted to do i
 ## Choosing the right NeoPixel Types
 There are quite a few NeoPixel types around. Most common are the WS2812. There are also a type called SK6812, which are fully compatible. Apparently, they have less voltage drop (compared to WS2812) and are more robust - but do not quote me on that, I did not do proper research on those facts.
 So, I went for those SK6812 ones and they worked fine for me in the end. They come in three styles:
-- IP30: the "blank" ones, they have no coating, not water proof or even resistant, good for indoor (not pictured here)
+- IP30: the "blank" ones, they have no coating, are not water proof or even resistant, but good for indoor (not pictured here)
 
 - IP65: they are sort of silicon coated and have self adhesive tape at the back, water resistant
 
