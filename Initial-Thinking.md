@@ -20,7 +20,8 @@ So, I went for those SK6812 ones and they worked fine for me in the end. They co
 <caption align="bottom">SK6812, 60 LEDs / m, IP65</caption>
 <tr>
 <td>
-<img src="https://github.com/ThomasStolt/Stair-Light-Project/blob/master/images/IMG_1907.jpg"/>
+<img src="https://github.com/ThomasStolt/Stair-Light-Project/blob/master/images/IMG_1907.jpg" height="200"/>
+<img src="https://github.com/ThomasStolt/Stair-Light-Project/blob/master/images/IMG_1909.jpg" height="200"/>
 </td>
 </tr>
 <tr>
