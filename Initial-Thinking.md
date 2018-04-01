@@ -16,7 +16,7 @@ So, I went for those SK6812 ones and they worked fine for me in the end. They co
 
 - IP65: they have a kind of "silicon hat" to protect them from humidity. I have seen people arguing that that will hinder heat dissipation, event if that were true, for this project, they are not on that long a time and rarely at full brightness. They self adhesive tape at the back.
 
-<table class="image">
+<table class="image" align="middle">
 <caption align="bottom">SK6812, 60 LEDs / m, IP65</caption>
 <tr>
 <td>
